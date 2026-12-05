@@ -434,3 +434,9 @@ progress { width: 100%; }
 .dark footer { background: #040A14; }
 
 @media (prefers-reduced-motion: reduce) { .hero, .hero-image img { animation: none; } }
+
+.compare { width: 100%; max-width: 750px; margin: 24px auto 0; border-collapse: collapse; text-align: left; background: #FFFFFF; }
+.compare th, .compare td { padding: 12px; border: 1px solid #BFD4EF; vertical-align: top; }
+.compare th { background: #176BCE; color: #FFFFFF; }
+.dark .compare { background: #111F36; }
+.dark .compare td { border-color: #233A5E; }

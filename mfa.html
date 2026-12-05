@@ -25,7 +25,7 @@
             <a href="index.html">Home</a>
             <a href="password.html">Password Security</a>
             <a href="mfa.html" aria-current="page">Multi-Factor Authentication</a>
-            <a href="quiz.html">Quiz</a>
+            <a href="mfa.html#quiz-section">Quiz</a>
             <button type="button" id="theme">Dark mode</button>
         </nav>
     </header>
@@ -148,11 +148,16 @@
 
             <h2>Which MFA Method Is Strongest?</h2>
 
-            <ol class="tips">
-                <li><span><strong>Best:</strong> security keys and passkeys, which are designed to resist phishing.</span></li>
-                <li><span><strong>Good:</strong> authenticator apps, using number matching where offered.</span></li>
-                <li><span><strong>Basic:</strong> codes sent by text message or email. They are easier to steal, but still better than no MFA.</span></li>
-            </ol>
+            <table class="compare">
+                <thead>
+                    <tr><th scope="col">Strength</th><th scope="col">Method</th><th scope="col">Why</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Best</td><td>Security keys and passkeys</td><td>Designed to resist phishing</td></tr>
+                    <tr><td>Good</td><td>Authenticator apps</td><td>Use number matching where offered</td></tr>
+                    <tr><td>Basic</td><td>Text message or email codes</td><td>Easier to steal, but better than no MFA</td></tr>
+                </tbody>
+            </table>
 
         </section>
 
@@ -196,6 +201,14 @@
 
         </section>
 
+    <section class="introduction" id="quiz-section">
+            <h2>Security Quiz</h2>
+            <p>Five quick questions. See how well you can protect your accounts.</p>
+            <div class="password-box" id="quiz">
+                <noscript>Please enable JavaScript to take the quiz.</noscript>
+            </div>
+        </section>
+
     </main>
 
     
@@ -217,10 +230,13 @@
         Lance Jacob Daro
     </p>
 
+    <p>Illustrations and site improvements created with help from Claude, an AI assistant.</p>
+
 </footer>
 
 
     <script src="mfa.js"></script>
+    <script src="quiz.js"></script>
     <script src="site.js"></script>
 
 </body>
