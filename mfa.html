@@ -9,24 +9,27 @@
     <title>SecureX | Multi-Factor Authentication</title>
 
     <!-- Connect CSS file -->
+    <meta name="description" content="SecureX teaches password security and multi-factor authentication in simple terms.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23176BCE'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Arial'>X</text></svg>">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- Website Header -->
+    <a class="skip" href="#main">Skip to content</a>
     <header>
-        <h2>SecureX</h2>
+        <a class="logo" href="index.html">Secure<span>X</span></a>
 
         <nav>
             <a href="index.html">Home</a>
             <a href="password.html">Password Security</a>
-            <a href="mfa.html">Multi-Factor Authentication</a>
+            <a href="mfa.html" aria-current="page">Multi-Factor Authentication</a>
         </nav>
     </header>
 
     <!-- Main Content -->
-    <main>
+    <main id="main">
 
         
 <!-- MFA Hero Section -->
@@ -52,7 +55,7 @@
 
         <div class="hero-image">
 
-            <img src="images/mfa-illustration.png"
+            <img src="images/mfa-illustration.webp" width="700" height="700"
                  alt="Smartphone showing multi-factor authentication verification">
 
         </div>
@@ -100,22 +103,37 @@
         <section class="introduction" id="mfa-types">
             <h2>Common Types of Authentication</h2>
 
-            <p>
-                <strong>1. Something You Know</strong><br>
-                This includes passwords, PINs, or security answers.
-            </p>
+            <div class="topic-grid">
+                <div class="topic-card">
+                    <h3>Something You Know</h3>
+                    <p>This includes passwords, PINs, or security answers.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Something You Have</h3>
+                    <p>This includes a mobile phone, security key,
+                or authentication app.</p>
+                </div>
+                <div class="topic-card">
+                    <h3>Something You Are</h3>
+                    <p>This includes fingerprints, facial recognition,
+                or other biometric features.</p>
+                </div>
+            </div>
 
-            <p>
-                <strong>2. Something You Have</strong><br>
-                This includes a mobile phone, security key,
-                or authentication app.
-            </p>
+            <p class="note">True MFA combines different types. A password plus a PIN is still only "something you know".</p>
 
-            <p>
-                <strong>3. Something You Are</strong><br>
-                This includes fingerprints, facial recognition,
-                or other biometric features.
-            </p>
+        </section>
+
+        <!-- Method comparison -->
+        <section class="introduction">
+
+            <h2>Which MFA Method Is Strongest?</h2>
+
+            <ol class="tips">
+                <li><span><strong>Best:</strong> security keys and passkeys, which are designed to resist phishing.</span></li>
+                <li><span><strong>Good:</strong> authenticator apps, using number matching where offered.</span></li>
+                <li><span><strong>Basic:</strong> codes sent by text message or email. They are easier to steal, but still better than no MFA.</span></li>
+            </ol>
 
         </section>
 
@@ -149,15 +167,13 @@
 
             <h2>Tips for Using MFA Safely</h2>
 
-            <p>1. Enable MFA on important online accounts.</p>
-
-            <p>2. Never share your verification codes with anyone.</p>
-
-            <p>3. Use an authenticator app when available.</p>
-
-            <p>4. Keep your recovery information updated.</p>
-
-            <p>5. Never approve login requests that you did not make.</p>
+            <ol class="tips">
+                <li>Enable MFA on important online accounts.</li>
+                <li>Never share your verification codes with anyone.</li>
+                <li>Use an authenticator app when available.</li>
+                <li>Keep your recovery information updated.</li>
+                <li>Never approve login requests that you did not make.</li>
+            </ol>
 
         </section>
 

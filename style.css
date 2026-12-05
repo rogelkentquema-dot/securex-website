@@ -229,42 +229,23 @@ nav a:hover {
     box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
 }
 
-.password-box input {
-    width: 100%;
-    padding: 13px;
-    border: 1px solid #BFD4EF;
-    border-radius: 7px;
-    margin-bottom: 15px;
-    font-size: 15px;
+.password-box { text-align: left; }
+.password-box label { display: block; font-weight: bold; margin-bottom: 8px; }
+.input-row { display: flex; gap: 8px; }
+.input-row input {
+    flex: 1; min-width: 0; padding: 13px; font-size: 16px;
+    border: 1px solid #7F9CC4; border-radius: 7px;
 }
-
-.password-box input:focus {
-    outline: none;
-    border-color: #176BCE;
+.input-row button {
+    padding: 0 18px; border: 0; border-radius: 7px; cursor: pointer;
+    background: #176BCE; color: #FFFFFF; font-weight: bold;
 }
-
-.password-box button {
-    width: 100%;
-    padding: 13px;
-    background-color: #176BCE;
-    color: #FFFFFF;
-    border: none;
-    border-radius: 7px;
-    cursor: pointer;
-    font-size: 15px;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-.password-box button:hover {
-    background-color: #0B1F3A;
-}
-
-#result {
-    margin-top: 20px;
-    color: #176BCE;
-    font-weight: bold;
-}
+meter { width: 100%; height: 18px; margin-top: 16px; }
+.introduction #result { font-weight: bold; color: #0B1F3A; }
+#checks { list-style: none; margin: 8px 0 16px; }
+#checks li::before { content: "○ "; }
+#checks li.pass { color: #136C3A; }
+#checks li.pass::before { content: "✓ "; }
 
 
 /* =================================
@@ -358,4 +339,50 @@ footer p {
     footer {
         padding: 22px 12px;
     }
+}
+
+
+/* =================================
+   IMPROVEMENTS
+================================= */
+
+header { position: sticky; top: 0; z-index: 10; }
+.logo { font-size: 26px; font-weight: bold; color: #0B1F3A; text-decoration: none; }
+.logo span { color: #176BCE; }
+nav a { padding: 6px 2px; border-bottom: 3px solid transparent; }
+nav a[aria-current="page"] { color: #176BCE; border-bottom-color: #176BCE; }
+section[id] { scroll-margin-top: 110px; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #F59E0B; outline-offset: 2px; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 10px; top: 10px; z-index: 20; background: #FFFFFF; padding: 8px 12px; }
+
+@media (min-width: 769px) {
+    .hero-text { text-align: left; }
+    .hero p { margin-left: 0; }
+    .hero .button { margin: 5px 10px 5px 0; }
+}
+.hero .button + .button { background: #FFFFFF; color: #176BCE; box-shadow: inset 0 0 0 2px #176BCE; }
+
+.introduction { padding-top: 36px; padding-bottom: 36px; }
+.introduction .tips { list-style: none; counter-reset: tip; max-width: 700px; margin: 24px auto 0; text-align: left; }
+.tips li {
+    counter-increment: tip; display: flex; gap: 14px; align-items: center;
+    background: #FFFFFF; border: 1px solid #E1ECFA; border-radius: 10px;
+    padding: 14px 18px; margin-bottom: 10px; color: #52657D;
+}
+.tips li::before {
+    content: counter(tip); flex: 0 0 30px; height: 30px; border-radius: 50%;
+    background: #176BCE; color: #FFFFFF; font-weight: bold;
+    display: grid; place-items: center;
+}
+.tips li strong { color: #0B1F3A; white-space: nowrap; }
+.introduction .note { font-size: 14px; margin-top: 20px; }
+
+@media (max-width: 768px) {
+    header { position: static; gap: 8px; }
+    section[id] { scroll-margin-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
 }
