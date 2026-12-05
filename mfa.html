@@ -25,6 +25,8 @@
             <a href="index.html">Home</a>
             <a href="password.html">Password Security</a>
             <a href="mfa.html" aria-current="page">Multi-Factor Authentication</a>
+            <a href="quiz.html">Quiz</a>
+            <button type="button" id="theme">Dark mode</button>
         </nav>
     </header>
 
@@ -55,7 +57,7 @@
 
         <div class="hero-image">
 
-            <img src="images/mfa-illustration.webp" width="700" height="700"
+            <img src="images/mfa-illustration.svg" width="700" height="700"
                  alt="Smartphone showing multi-factor authentication verification">
 
         </div>
@@ -122,6 +124,23 @@
 
             <p class="note">True MFA combines different types. A password plus a PIN is still only "something you know".</p>
 
+        </section>
+
+        <section class="introduction">
+            <h2>Try an MFA Practice Demo</h2>
+            <p>This is a pretend login. No account or real code is involved.</p>
+            <div class="password-box">
+                <button type="button" class="button" id="send">1. Send practice code</button>
+                <p id="code" class="big" aria-live="polite"></p>
+                <form id="verify">
+                    <label for="entry">2. Type the 6-digit practice code</label>
+                    <div class="input-row">
+                        <input id="entry" inputmode="numeric" maxlength="6" autocomplete="off">
+                        <button type="submit">Verify</button>
+                    </div>
+                </form>
+                <p id="status" aria-live="polite"></p>
+            </div>
         </section>
 
         <!-- Method comparison -->
@@ -200,6 +219,9 @@
 
 </footer>
 
+
+    <script src="mfa.js"></script>
+    <script src="site.js"></script>
 
 </body>
 
